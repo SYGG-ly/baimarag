@@ -1,0 +1,2 @@
+# Neo4j Knowledge Graph Extension Requirements
+neo4j>=5.14.0
